@@ -1,0 +1,710 @@
+2025-10-31 20:14:00,288 - INFO - DatasetVerifier initialized for path: C:\Users\ASUS\Desktop\ml\Data
+2025-10-31 20:14:18,613 - INFO - Starting dataset verification for all subjects...
+2025-10-31 20:14:18,621 - INFO - Found 50 subject folders
+2025-10-31 20:14:18,627 - INFO - Subject 01: Completeness 100.0%
+2025-10-31 20:14:18,631 - INFO - Subject 02: Completeness 100.0%
+2025-10-31 20:14:18,634 - INFO - Subject 03: Completeness 100.0%
+2025-10-31 20:14:18,637 - INFO - Subject 04: Completeness 100.0%
+2025-10-31 20:14:18,641 - INFO - Subject 05: Completeness 100.0%
+2025-10-31 20:14:18,644 - INFO - Subject 06: Completeness 100.0%
+2025-10-31 20:14:18,649 - INFO - Subject 07: Completeness 100.0%
+2025-10-31 20:14:18,653 - INFO - Subject 08: Completeness 100.0%
+2025-10-31 20:14:18,657 - INFO - Subject 09: Completeness 100.0%
+2025-10-31 20:14:18,660 - INFO - Subject 10: Completeness 100.0%
+2025-10-31 20:14:18,664 - INFO - Subject 11: Completeness 100.0%
+2025-10-31 20:14:18,668 - INFO - Subject 12: Completeness 100.0%
+2025-10-31 20:14:18,672 - INFO - Subject 13: Completeness 100.0%
+2025-10-31 20:14:18,676 - INFO - Subject 14: Completeness 100.0%
+2025-10-31 20:14:18,678 - INFO - Subject 15: Completeness 100.0%
+2025-10-31 20:14:18,682 - INFO - Subject 16: Completeness 100.0%
+2025-10-31 20:14:18,685 - INFO - Subject 17: Completeness 100.0%
+2025-10-31 20:14:18,690 - INFO - Subject 18: Completeness 100.0%
+2025-10-31 20:14:18,695 - INFO - Subject 19: Completeness 100.0%
+2025-10-31 20:14:18,699 - INFO - Subject 20: Completeness 100.0%
+2025-10-31 20:14:18,702 - INFO - Subject 21: Completeness 100.0%
+2025-10-31 20:14:18,708 - INFO - Subject 22: Completeness 100.0%
+2025-10-31 20:14:18,711 - INFO - Subject 23: Completeness 100.0%
+2025-10-31 20:14:18,715 - INFO - Subject 24: Completeness 100.0%
+2025-10-31 20:14:18,718 - INFO - Subject 25: Completeness 100.0%
+2025-10-31 20:14:18,722 - INFO - Subject 26: Completeness 100.0%
+2025-10-31 20:14:18,726 - INFO - Subject 27: Completeness 100.0%
+2025-10-31 20:14:18,730 - INFO - Subject 28: Completeness 100.0%
+2025-10-31 20:14:18,733 - INFO - Subject 29: Completeness 100.0%
+2025-10-31 20:14:18,736 - INFO - Subject 30: Completeness 100.0%
+2025-10-31 20:14:18,741 - INFO - Subject 31: Completeness 100.0%
+2025-10-31 20:14:18,744 - INFO - Subject 32: Completeness 100.0%
+2025-10-31 20:14:18,747 - INFO - Subject 33: Completeness 100.0%
+2025-10-31 20:14:18,752 - INFO - Subject 34: Completeness 100.0%
+2025-10-31 20:14:18,757 - INFO - Subject 35: Completeness 100.0%
+2025-10-31 20:14:18,761 - INFO - Subject 36: Completeness 100.0%
+2025-10-31 20:14:18,763 - INFO - Subject 37: Completeness 100.0%
+2025-10-31 20:14:18,767 - INFO - Subject 38: Completeness 100.0%
+2025-10-31 20:14:18,771 - INFO - Subject 39: Completeness 100.0%
+2025-10-31 20:14:18,775 - INFO - Subject 40: Completeness 100.0%
+2025-10-31 20:14:18,778 - INFO - Subject 41: Completeness 100.0%
+2025-10-31 20:14:18,783 - INFO - Subject 42: Completeness 100.0%
+2025-10-31 20:14:18,787 - INFO - Subject 43: Completeness 100.0%
+2025-10-31 20:14:18,791 - INFO - Subject 44: Completeness 100.0%
+2025-10-31 20:14:18,795 - INFO - Subject 45: Completeness 100.0%
+2025-10-31 20:14:18,799 - INFO - Subject 46: Completeness 100.0%
+2025-10-31 20:14:18,803 - INFO - Subject 47: Completeness 100.0%
+2025-10-31 20:14:18,808 - INFO - Subject 48: Completeness 100.0%
+2025-10-31 20:14:18,812 - INFO - Subject 49: Completeness 100.0%
+2025-10-31 20:14:18,815 - INFO - Subject 50: Completeness 100.0%
+2025-10-31 20:14:18,870 - INFO - Dataset verification completed!
+2025-10-31 20:16:58,060 - INFO - Phase 1 verification completed successfully!
+2025-10-31 20:17:55,694 - INFO - DataPreprocessor initialized
+2025-10-31 20:17:55,696 - INFO - Starting data loading for all subjects...
+2025-10-31 20:17:55,703 - INFO - Limiting data loading to 50 subjects
+2025-10-31 20:17:55,705 - INFO - 
+============================================================
+2025-10-31 20:17:55,707 - INFO - Loading Subject 01
+2025-10-31 20:17:55,709 - INFO - ============================================================
+2025-10-31 20:17:55,713 - INFO - Loaded annotation from 01_annotation.json
+2025-10-31 20:17:55,915 - INFO - Loaded SpO2 data: 35165 samples
+2025-10-31 20:17:55,928 - INFO - Interpolation: 6735 missing values → 0 remaining
+2025-10-31 20:17:55,930 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:56,125 - INFO - Loaded HR data: 35190 samples
+2025-10-31 20:17:56,134 - INFO - Interpolation: 12594 missing values → 0 remaining
+2025-10-31 20:17:56,137 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:56,155 - INFO - Loaded Sleep Stage data: 1174 samples
+2025-10-31 20:17:56,156 - INFO - ✓ Successfully loaded subject 01
+2025-10-31 20:17:56,160 - INFO - 
+============================================================
+2025-10-31 20:17:56,161 - INFO - Loading Subject 02
+2025-10-31 20:17:56,163 - INFO - ============================================================
+2025-10-31 20:17:56,167 - INFO - Loaded annotation from 02_annotation.json
+2025-10-31 20:17:56,320 - INFO - Loaded SpO2 data: 35972 samples
+2025-10-31 20:17:56,325 - INFO - Interpolation: 11 missing values → 0 remaining
+2025-10-31 20:17:56,328 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:56,556 - INFO - Loaded HR data: 37050 samples
+2025-10-31 20:17:56,560 - INFO - Interpolation: 684 missing values → 0 remaining
+2025-10-31 20:17:56,563 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:56,579 - INFO - Loaded Sleep Stage data: 1262 samples
+2025-10-31 20:17:56,581 - INFO - ✓ Successfully loaded subject 02
+2025-10-31 20:17:56,587 - INFO - 
+============================================================
+2025-10-31 20:17:56,588 - INFO - Loading Subject 03
+2025-10-31 20:17:56,590 - INFO - ============================================================
+2025-10-31 20:17:56,594 - INFO - Loaded annotation from 03_annotation.json
+2025-10-31 20:17:56,729 - INFO - Loaded SpO2 data: 31308 samples
+2025-10-31 20:17:56,736 - INFO - Interpolation: 38 missing values → 0 remaining
+2025-10-31 20:17:56,738 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:56,887 - INFO - Loaded HR data: 31920 samples
+2025-10-31 20:17:56,893 - INFO - Interpolation: 16699 missing values → 0 remaining
+2025-10-31 20:17:56,895 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:56,903 - INFO - Loaded Sleep Stage data: 1203 samples
+2025-10-31 20:17:56,905 - INFO - ✓ Successfully loaded subject 03
+2025-10-31 20:17:56,907 - INFO - 
+============================================================
+2025-10-31 20:17:56,910 - INFO - Loading Subject 04
+2025-10-31 20:17:56,911 - INFO - ============================================================
+2025-10-31 20:17:56,914 - INFO - Loaded annotation from 04_annotation.json
+2025-10-31 20:17:57,043 - INFO - Loaded SpO2 data: 30526 samples
+2025-10-31 20:17:57,051 - INFO - Interpolation: 500 missing values → 0 remaining
+2025-10-31 20:17:57,054 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:57,215 - INFO - Loaded HR data: 30330 samples
+2025-10-31 20:17:57,223 - INFO - Interpolation: 1516 missing values → 0 remaining
+2025-10-31 20:17:57,225 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:57,233 - INFO - Loaded Sleep Stage data: 1028 samples
+2025-10-31 20:17:57,234 - INFO - ✓ Successfully loaded subject 04
+2025-10-31 20:17:57,239 - INFO - 
+============================================================
+2025-10-31 20:17:57,241 - INFO - Loading Subject 05
+2025-10-31 20:17:57,242 - INFO - ============================================================
+2025-10-31 20:17:57,247 - INFO - Loaded annotation from 05_annotation.json
+2025-10-31 20:17:57,407 - INFO - Loaded SpO2 data: 35078 samples
+2025-10-31 20:17:57,412 - INFO - Interpolation: 16 missing values → 0 remaining
+2025-10-31 20:17:57,414 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:57,594 - INFO - Loaded HR data: 35070 samples
+2025-10-31 20:17:57,601 - INFO - Interpolation: 147 missing values → 0 remaining
+2025-10-31 20:17:57,603 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:57,622 - INFO - Loaded Sleep Stage data: 1170 samples
+2025-10-31 20:17:57,623 - INFO - ✓ Successfully loaded subject 05
+2025-10-31 20:17:57,628 - INFO - 
+============================================================
+2025-10-31 20:17:57,628 - INFO - Loading Subject 06
+2025-10-31 20:17:57,631 - INFO - ============================================================
+2025-10-31 20:17:57,635 - INFO - Loaded annotation from 06_annotation.json
+2025-10-31 20:17:57,794 - INFO - Loaded SpO2 data: 30278 samples
+2025-10-31 20:17:57,798 - INFO - Interpolation: 418 missing values → 0 remaining
+2025-10-31 20:17:57,802 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:57,968 - INFO - Loaded HR data: 36900 samples
+2025-10-31 20:17:57,974 - INFO - Interpolation: 2955 missing values → 0 remaining
+2025-10-31 20:17:57,976 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:57,994 - INFO - Loaded Sleep Stage data: 1231 samples
+2025-10-31 20:17:57,995 - INFO - ✓ Successfully loaded subject 06
+2025-10-31 20:17:57,998 - INFO - 
+============================================================
+2025-10-31 20:17:58,001 - INFO - Loading Subject 07
+2025-10-31 20:17:58,002 - INFO - ============================================================
+2025-10-31 20:17:58,006 - INFO - Loaded annotation from 07_annotation.json
+2025-10-31 20:17:58,118 - INFO - Loaded SpO2 data: 25040 samples
+2025-10-31 20:17:58,122 - INFO - Interpolation: 196 missing values → 0 remaining
+2025-10-31 20:17:58,124 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:58,239 - INFO - Loaded HR data: 24810 samples
+2025-10-31 20:17:58,245 - INFO - Interpolation: 27 missing values → 0 remaining
+2025-10-31 20:17:58,246 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:58,257 - INFO - Loaded Sleep Stage data: 910 samples
+2025-10-31 20:17:58,257 - INFO - ✓ Successfully loaded subject 07
+2025-10-31 20:17:58,260 - INFO - 
+============================================================
+2025-10-31 20:17:58,263 - INFO - Loading Subject 08
+2025-10-31 20:17:58,264 - INFO - ============================================================
+2025-10-31 20:17:58,270 - INFO - Loaded annotation from 08_annotation.json
+2025-10-31 20:17:58,442 - INFO - Loaded SpO2 data: 40440 samples
+2025-10-31 20:17:58,447 - INFO - Interpolation: 10 missing values → 0 remaining
+2025-10-31 20:17:58,450 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:58,622 - INFO - Loaded HR data: 37710 samples
+2025-10-31 20:17:58,631 - INFO - Interpolation: 25139 missing values → 0 remaining
+2025-10-31 20:17:58,633 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:58,651 - INFO - Loaded Sleep Stage data: 1348 samples
+2025-10-31 20:17:58,653 - INFO - ✓ Successfully loaded subject 08
+2025-10-31 20:17:58,657 - INFO - 
+============================================================
+2025-10-31 20:17:58,658 - INFO - Loading Subject 09
+2025-10-31 20:17:58,660 - INFO - ============================================================
+2025-10-31 20:17:58,664 - INFO - Loaded annotation from 09_annotation.json
+2025-10-31 20:17:58,829 - INFO - Loaded SpO2 data: 39036 samples
+2025-10-31 20:17:58,838 - INFO - Interpolation: 28 missing values → 0 remaining
+2025-10-31 20:17:58,841 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:59,118 - INFO - Loaded HR data: 39120 samples
+2025-10-31 20:17:59,125 - INFO - Interpolation: 11 missing values → 0 remaining
+2025-10-31 20:17:59,128 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:59,140 - INFO - Loaded Sleep Stage data: 1305 samples
+2025-10-31 20:17:59,141 - INFO - ✓ Successfully loaded subject 09
+2025-10-31 20:17:59,145 - INFO - 
+============================================================
+2025-10-31 20:17:59,148 - INFO - Loading Subject 10
+2025-10-31 20:17:59,149 - INFO - ============================================================
+2025-10-31 20:17:59,154 - INFO - Loaded annotation from 10_annotation.json
+2025-10-31 20:17:59,365 - INFO - Loaded SpO2 data: 30162 samples
+2025-10-31 20:17:59,377 - INFO - Interpolation: 67 missing values → 0 remaining
+2025-10-31 20:17:59,380 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:59,597 - INFO - Loaded HR data: 30390 samples
+2025-10-31 20:17:59,604 - INFO - Interpolation: 9049 missing values → 0 remaining
+2025-10-31 20:17:59,607 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:59,616 - INFO - Loaded Sleep Stage data: 1126 samples
+2025-10-31 20:17:59,618 - INFO - ✓ Successfully loaded subject 10
+2025-10-31 20:17:59,622 - INFO - 
+============================================================
+2025-10-31 20:17:59,624 - INFO - Loading Subject 11
+2025-10-31 20:17:59,625 - INFO - ============================================================
+2025-10-31 20:17:59,630 - INFO - Loaded annotation from 11_annotation.json
+2025-10-31 20:17:59,760 - INFO - Loaded SpO2 data: 28065 samples
+2025-10-31 20:17:59,769 - INFO - Interpolation: 21 missing values → 0 remaining
+2025-10-31 20:17:59,772 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:59,958 - INFO - Loaded HR data: 28830 samples
+2025-10-31 20:17:59,965 - INFO - Interpolation: 15885 missing values → 0 remaining
+2025-10-31 20:17:59,969 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:17:59,992 - INFO - Loaded Sleep Stage data: 1196 samples
+2025-10-31 20:17:59,994 - INFO - ✓ Successfully loaded subject 11
+2025-10-31 20:17:59,998 - INFO - 
+============================================================
+2025-10-31 20:17:59,999 - INFO - Loading Subject 12
+2025-10-31 20:18:00,004 - INFO - ============================================================
+2025-10-31 20:18:00,018 - INFO - Loaded annotation from 12_annotation.json
+2025-10-31 20:18:00,208 - INFO - Loaded SpO2 data: 33496 samples
+2025-10-31 20:18:00,211 - INFO - Interpolation: 26 missing values → 0 remaining
+2025-10-31 20:18:00,214 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:00,359 - INFO - Loaded HR data: 33480 samples
+2025-10-31 20:18:00,366 - INFO - Interpolation: 639 missing values → 0 remaining
+2025-10-31 20:18:00,369 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:00,395 - INFO - Loaded Sleep Stage data: 1117 samples
+2025-10-31 20:18:00,397 - INFO - ✓ Successfully loaded subject 12
+2025-10-31 20:18:00,407 - INFO - 
+============================================================
+2025-10-31 20:18:00,408 - INFO - Loading Subject 13
+2025-10-31 20:18:00,412 - INFO - ============================================================
+2025-10-31 20:18:00,421 - INFO - Loaded annotation from 13_annotation.json
+2025-10-31 20:18:00,628 - INFO - Loaded SpO2 data: 31200 samples
+2025-10-31 20:18:00,633 - INFO - Interpolation: 1180 missing values → 0 remaining
+2025-10-31 20:18:00,635 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:00,775 - INFO - Loaded HR data: 31590 samples
+2025-10-31 20:18:00,780 - INFO - Interpolation: 694 missing values → 0 remaining
+2025-10-31 20:18:00,782 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:00,801 - INFO - Loaded Sleep Stage data: 1098 samples
+2025-10-31 20:18:00,803 - INFO - ✓ Successfully loaded subject 13
+2025-10-31 20:18:00,807 - INFO - 
+============================================================
+2025-10-31 20:18:00,808 - INFO - Loading Subject 14
+2025-10-31 20:18:00,811 - INFO - ============================================================
+2025-10-31 20:18:00,814 - INFO - Loaded annotation from 14_annotation.json
+2025-10-31 20:18:00,985 - INFO - Loaded SpO2 data: 34738 samples
+2025-10-31 20:18:00,991 - INFO - Interpolation: 224 missing values → 0 remaining
+2025-10-31 20:18:00,994 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:01,227 - INFO - Loaded HR data: 34950 samples
+2025-10-31 20:18:01,239 - INFO - Interpolation: 3531 missing values → 0 remaining
+2025-10-31 20:18:01,241 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:01,258 - INFO - Loaded Sleep Stage data: 1278 samples
+2025-10-31 20:18:01,259 - INFO - ✓ Successfully loaded subject 14
+2025-10-31 20:18:01,264 - INFO - 
+============================================================
+2025-10-31 20:18:01,265 - INFO - Loading Subject 15
+2025-10-31 20:18:01,267 - INFO - ============================================================
+2025-10-31 20:18:01,271 - INFO - Loaded annotation from 15_annotation.json
+2025-10-31 20:18:01,438 - INFO - Loaded SpO2 data: 24665 samples
+2025-10-31 20:18:01,442 - INFO - Interpolation: 838 missing values → 0 remaining
+2025-10-31 20:18:01,444 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:01,577 - INFO - Loaded HR data: 27570 samples
+2025-10-31 20:18:01,582 - INFO - Interpolation: 2160 missing values → 0 remaining
+2025-10-31 20:18:01,584 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:01,603 - INFO - Loaded Sleep Stage data: 920 samples
+2025-10-31 20:18:01,604 - INFO - ✓ Successfully loaded subject 15
+2025-10-31 20:18:01,608 - INFO - 
+============================================================
+2025-10-31 20:18:01,610 - INFO - Loading Subject 16
+2025-10-31 20:18:01,611 - INFO - ============================================================
+2025-10-31 20:18:01,615 - INFO - Loaded annotation from 16_annotation.json
+2025-10-31 20:18:01,802 - INFO - Loaded SpO2 data: 36152 samples
+2025-10-31 20:18:01,809 - INFO - Interpolation: 425 missing values → 0 remaining
+2025-10-31 20:18:01,812 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:02,031 - INFO - Loaded HR data: 36060 samples
+2025-10-31 20:18:02,037 - INFO - Interpolation: 28 missing values → 0 remaining
+2025-10-31 20:18:02,041 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:02,058 - INFO - Loaded Sleep Stage data: 1221 samples
+2025-10-31 20:18:02,060 - INFO - ✓ Successfully loaded subject 16
+2025-10-31 20:18:02,064 - INFO - 
+============================================================
+2025-10-31 20:18:02,065 - INFO - Loading Subject 17
+2025-10-31 20:18:02,066 - INFO - ============================================================
+2025-10-31 20:18:02,073 - INFO - Loaded annotation from 17_annotation.json
+2025-10-31 20:18:02,223 - INFO - Loaded SpO2 data: 27592 samples
+2025-10-31 20:18:02,230 - INFO - Interpolation: 66 missing values → 0 remaining
+2025-10-31 20:18:02,232 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:02,485 - INFO - Loaded HR data: 42420 samples
+2025-10-31 20:18:02,494 - INFO - Interpolation: 5676 missing values → 0 remaining
+2025-10-31 20:18:02,498 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:02,510 - INFO - Loaded Sleep Stage data: 1266 samples
+2025-10-31 20:18:02,512 - INFO - ✓ Successfully loaded subject 17
+2025-10-31 20:18:02,518 - INFO - 
+============================================================
+2025-10-31 20:18:02,520 - INFO - Loading Subject 18
+2025-10-31 20:18:02,521 - INFO - ============================================================
+2025-10-31 20:18:02,527 - INFO - Loaded annotation from 18_annotation.json
+2025-10-31 20:18:02,704 - INFO - Loaded SpO2 data: 34839 samples
+2025-10-31 20:18:02,708 - INFO - Interpolation: 432 missing values → 0 remaining
+2025-10-31 20:18:02,710 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:02,871 - INFO - Loaded HR data: 34830 samples
+2025-10-31 20:18:02,875 - INFO - Interpolation: 76 missing values → 0 remaining
+2025-10-31 20:18:02,878 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:02,894 - INFO - Loaded Sleep Stage data: 1350 samples
+2025-10-31 20:18:02,895 - INFO - ✓ Successfully loaded subject 18
+2025-10-31 20:18:02,901 - INFO - 
+============================================================
+2025-10-31 20:18:02,903 - INFO - Loading Subject 19
+2025-10-31 20:18:02,904 - INFO - ============================================================
+2025-10-31 20:18:02,909 - INFO - Loaded annotation from 19_annotation.json
+2025-10-31 20:18:03,069 - INFO - Loaded SpO2 data: 32270 samples
+2025-10-31 20:18:03,074 - INFO - Interpolation: 67 missing values → 0 remaining
+2025-10-31 20:18:03,076 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:03,233 - INFO - Loaded HR data: 32460 samples
+2025-10-31 20:18:03,241 - INFO - Interpolation: 497 missing values → 0 remaining
+2025-10-31 20:18:03,243 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:03,261 - INFO - Loaded Sleep Stage data: 1109 samples
+2025-10-31 20:18:03,262 - INFO - ✓ Successfully loaded subject 19
+2025-10-31 20:18:03,265 - INFO - 
+============================================================
+2025-10-31 20:18:03,268 - INFO - Loading Subject 20
+2025-10-31 20:18:03,271 - INFO - ============================================================
+2025-10-31 20:18:03,276 - INFO - Loaded annotation from 20_annotation.json
+2025-10-31 20:18:03,396 - INFO - Loaded SpO2 data: 21764 samples
+2025-10-31 20:18:03,402 - INFO - Interpolation: 19 missing values → 0 remaining
+2025-10-31 20:18:03,405 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:03,508 - INFO - Loaded HR data: 22350 samples
+2025-10-31 20:18:03,514 - INFO - Interpolation: 4492 missing values → 0 remaining
+2025-10-31 20:18:03,517 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:03,525 - INFO - Loaded Sleep Stage data: 1134 samples
+2025-10-31 20:18:03,526 - INFO - ✓ Successfully loaded subject 20
+2025-10-31 20:18:03,530 - INFO - 
+============================================================
+2025-10-31 20:18:03,531 - INFO - Loading Subject 21
+2025-10-31 20:18:03,536 - INFO - ============================================================
+2025-10-31 20:18:03,543 - INFO - Loaded annotation from 21_annotation.json
+2025-10-31 20:18:03,756 - INFO - Loaded SpO2 data: 39275 samples
+2025-10-31 20:18:03,762 - INFO - Interpolation: 245 missing values → 0 remaining
+2025-10-31 20:18:03,764 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:03,925 - INFO - Loaded HR data: 39450 samples
+2025-10-31 20:18:03,931 - INFO - Interpolation: 15094 missing values → 0 remaining
+2025-10-31 20:18:03,934 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:03,950 - INFO - Loaded Sleep Stage data: 1416 samples
+2025-10-31 20:18:03,952 - INFO - ✓ Successfully loaded subject 21
+2025-10-31 20:18:03,957 - INFO - 
+============================================================
+2025-10-31 20:18:03,958 - INFO - Loading Subject 22
+2025-10-31 20:18:03,959 - INFO - ============================================================
+2025-10-31 20:18:03,962 - INFO - Loaded annotation from 22_annotation.json
+2025-10-31 20:18:04,174 - INFO - Loaded SpO2 data: 36317 samples
+2025-10-31 20:18:04,180 - INFO - Interpolation: 274 missing values → 0 remaining
+2025-10-31 20:18:04,182 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:04,358 - INFO - Loaded HR data: 36030 samples
+2025-10-31 20:18:04,367 - INFO - Interpolation: 34395 missing values → 0 remaining
+2025-10-31 20:18:04,370 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:04,378 - INFO - Loaded Sleep Stage data: 1308 samples
+2025-10-31 20:18:04,378 - INFO - ✓ Successfully loaded subject 22
+2025-10-31 20:18:04,382 - INFO - 
+============================================================
+2025-10-31 20:18:04,385 - INFO - Loading Subject 23
+2025-10-31 20:18:04,387 - INFO - ============================================================
+2025-10-31 20:18:04,391 - INFO - Loaded annotation from 23_annotation.json
+2025-10-31 20:18:04,524 - INFO - Loaded SpO2 data: 29933 samples
+2025-10-31 20:18:04,530 - INFO - Interpolation: 5 missing values → 0 remaining
+2025-10-31 20:18:04,534 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:04,690 - INFO - Loaded HR data: 29910 samples
+2025-10-31 20:18:04,697 - INFO - Interpolation: 6989 missing values → 0 remaining
+2025-10-31 20:18:04,698 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:04,716 - INFO - Loaded Sleep Stage data: 998 samples
+2025-10-31 20:18:04,717 - INFO - ✓ Successfully loaded subject 23
+2025-10-31 20:18:04,722 - INFO - 
+============================================================
+2025-10-31 20:18:04,723 - INFO - Loading Subject 24
+2025-10-31 20:18:04,724 - INFO - ============================================================
+2025-10-31 20:18:04,728 - INFO - Loaded annotation from 24_annotation.json
+2025-10-31 20:18:04,850 - INFO - Loaded SpO2 data: 27029 samples
+2025-10-31 20:18:04,855 - INFO - Interpolation: 230 missing values → 0 remaining
+2025-10-31 20:18:04,856 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:04,992 - INFO - Loaded HR data: 27330 samples
+2025-10-31 20:18:05,003 - INFO - Interpolation: 26742 missing values → 0 remaining
+2025-10-31 20:18:05,005 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:05,022 - INFO - Loaded Sleep Stage data: 987 samples
+2025-10-31 20:18:05,023 - INFO - ✓ Successfully loaded subject 24
+2025-10-31 20:18:05,026 - INFO - 
+============================================================
+2025-10-31 20:18:05,028 - INFO - Loading Subject 25
+2025-10-31 20:18:05,030 - INFO - ============================================================
+2025-10-31 20:18:05,034 - INFO - Loaded annotation from 25_annotation.json
+2025-10-31 20:18:05,209 - INFO - Loaded SpO2 data: 39693 samples
+2025-10-31 20:18:05,215 - INFO - Interpolation: 17 missing values → 0 remaining
+2025-10-31 20:18:05,217 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:05,390 - INFO - Loaded HR data: 39690 samples
+2025-10-31 20:18:05,395 - INFO - Interpolation: 6780 missing values → 0 remaining
+2025-10-31 20:18:05,397 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:05,405 - INFO - Loaded Sleep Stage data: 1324 samples
+2025-10-31 20:18:05,406 - INFO - ✓ Successfully loaded subject 25
+2025-10-31 20:18:05,410 - INFO - 
+============================================================
+2025-10-31 20:18:05,411 - INFO - Loading Subject 26
+2025-10-31 20:18:05,412 - INFO - ============================================================
+2025-10-31 20:18:05,417 - INFO - Loaded annotation from 26_annotation.json
+2025-10-31 20:18:05,576 - INFO - Loaded SpO2 data: 40093 samples
+2025-10-31 20:18:05,582 - INFO - Interpolation: 8 missing values → 0 remaining
+2025-10-31 20:18:05,586 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:05,757 - INFO - Loaded HR data: 40080 samples
+2025-10-31 20:18:05,764 - INFO - Interpolation: 3 missing values → 0 remaining
+2025-10-31 20:18:05,767 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:05,783 - INFO - Loaded Sleep Stage data: 1337 samples
+2025-10-31 20:18:05,785 - INFO - ✓ Successfully loaded subject 26
+2025-10-31 20:18:05,788 - INFO - 
+============================================================
+2025-10-31 20:18:05,790 - INFO - Loading Subject 27
+2025-10-31 20:18:05,790 - INFO - ============================================================
+2025-10-31 20:18:05,795 - INFO - Loaded annotation from 27_annotation.json
+2025-10-31 20:18:05,968 - INFO - Loaded SpO2 data: 28833 samples
+2025-10-31 20:18:05,973 - INFO - Interpolation: 312 missing values → 0 remaining
+2025-10-31 20:18:05,975 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:06,102 - INFO - Loaded HR data: 28650 samples
+2025-10-31 20:18:06,108 - INFO - Interpolation: 18 missing values → 0 remaining
+2025-10-31 20:18:06,110 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:06,120 - INFO - Loaded Sleep Stage data: 1086 samples
+2025-10-31 20:18:06,120 - INFO - ✓ Successfully loaded subject 27
+2025-10-31 20:18:06,124 - INFO - 
+============================================================
+2025-10-31 20:18:06,125 - INFO - Loading Subject 28
+2025-10-31 20:18:06,126 - INFO - ============================================================
+2025-10-31 20:18:06,130 - INFO - Loaded annotation from 28_annotation.json
+2025-10-31 20:18:06,258 - INFO - Loaded SpO2 data: 31114 samples
+2025-10-31 20:18:06,262 - INFO - Interpolation: 41 missing values → 0 remaining
+2025-10-31 20:18:06,264 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:06,401 - INFO - Loaded HR data: 31110 samples
+2025-10-31 20:18:06,414 - INFO - Interpolation: 584 missing values → 0 remaining
+2025-10-31 20:18:06,415 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:06,425 - INFO - Loaded Sleep Stage data: 1038 samples
+2025-10-31 20:18:06,426 - INFO - ✓ Successfully loaded subject 28
+2025-10-31 20:18:06,429 - INFO - 
+============================================================
+2025-10-31 20:18:06,430 - INFO - Loading Subject 29
+2025-10-31 20:18:06,432 - INFO - ============================================================
+2025-10-31 20:18:06,436 - INFO - Loaded annotation from 29_annotation.json
+2025-10-31 20:18:06,556 - INFO - Loaded SpO2 data: 30659 samples
+2025-10-31 20:18:06,561 - INFO - Interpolation: 2 missing values → 0 remaining
+2025-10-31 20:18:06,563 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:06,670 - INFO - Loaded HR data: 30810 samples
+2025-10-31 20:18:06,673 - INFO - Interpolation: 0 missing values → 0 remaining
+2025-10-31 20:18:06,675 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:06,683 - INFO - Loaded Sleep Stage data: 1028 samples
+2025-10-31 20:18:06,684 - INFO - ✓ Successfully loaded subject 29
+2025-10-31 20:18:06,688 - INFO - 
+============================================================
+2025-10-31 20:18:06,689 - INFO - Loading Subject 30
+2025-10-31 20:18:06,691 - INFO - ============================================================
+2025-10-31 20:18:06,695 - INFO - Loaded annotation from 30_annotation.json
+2025-10-31 20:18:06,822 - INFO - Loaded SpO2 data: 30717 samples
+2025-10-31 20:18:06,830 - INFO - Interpolation: 1769 missing values → 0 remaining
+2025-10-31 20:18:06,833 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:06,950 - INFO - Loaded HR data: 28800 samples
+2025-10-31 20:18:06,955 - INFO - Interpolation: 14 missing values → 0 remaining
+2025-10-31 20:18:06,956 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:06,971 - INFO - Loaded Sleep Stage data: 1188 samples
+2025-10-31 20:18:06,972 - INFO - ✓ Successfully loaded subject 30
+2025-10-31 20:18:06,975 - INFO - 
+============================================================
+2025-10-31 20:18:06,977 - INFO - Loading Subject 31
+2025-10-31 20:18:06,978 - INFO - ============================================================
+2025-10-31 20:18:06,983 - INFO - Loaded annotation from 31_annotation.json
+2025-10-31 20:18:07,112 - INFO - Loaded SpO2 data: 32497 samples
+2025-10-31 20:18:07,119 - INFO - Interpolation: 1276 missing values → 0 remaining
+2025-10-31 20:18:07,121 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:07,282 - INFO - Loaded HR data: 32310 samples
+2025-10-31 20:18:07,288 - INFO - Interpolation: 191 missing values → 0 remaining
+2025-10-31 20:18:07,291 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:07,309 - INFO - Loaded Sleep Stage data: 1193 samples
+2025-10-31 20:18:07,310 - INFO - ✓ Successfully loaded subject 31
+2025-10-31 20:18:07,314 - INFO - 
+============================================================
+2025-10-31 20:18:07,316 - INFO - Loading Subject 32
+2025-10-31 20:18:07,319 - INFO - ============================================================
+2025-10-31 20:18:07,322 - INFO - Loaded annotation from 32_annotation.json
+2025-10-31 20:18:07,471 - INFO - Loaded SpO2 data: 31667 samples
+2025-10-31 20:18:07,475 - INFO - Interpolation: 137 missing values → 0 remaining
+2025-10-31 20:18:07,479 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:07,633 - INFO - Loaded HR data: 32040 samples
+2025-10-31 20:18:07,638 - INFO - Interpolation: 25 missing values → 0 remaining
+2025-10-31 20:18:07,641 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:07,657 - INFO - Loaded Sleep Stage data: 1113 samples
+2025-10-31 20:18:07,658 - INFO - ✓ Successfully loaded subject 32
+2025-10-31 20:18:07,663 - INFO - 
+============================================================
+2025-10-31 20:18:07,664 - INFO - Loading Subject 33
+2025-10-31 20:18:07,665 - INFO - ============================================================
+2025-10-31 20:18:07,671 - INFO - Loaded annotation from 33_annotation.json
+2025-10-31 20:18:07,867 - INFO - Loaded SpO2 data: 33428 samples
+2025-10-31 20:18:07,875 - INFO - Interpolation: 8 missing values → 0 remaining
+2025-10-31 20:18:07,877 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:08,107 - INFO - Loaded HR data: 32160 samples
+2025-10-31 20:18:08,125 - INFO - Interpolation: 30380 missing values → 0 remaining
+2025-10-31 20:18:08,128 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:08,155 - INFO - Loaded Sleep Stage data: 1115 samples
+2025-10-31 20:18:08,159 - INFO - ✓ Successfully loaded subject 33
+2025-10-31 20:18:08,172 - INFO - 
+============================================================
+2025-10-31 20:18:08,174 - INFO - Loading Subject 34
+2025-10-31 20:18:08,180 - INFO - ============================================================
+2025-10-31 20:18:08,186 - INFO - Loaded annotation from 34_annotation.json
+2025-10-31 20:18:08,307 - INFO - Loaded SpO2 data: 25410 samples
+2025-10-31 20:18:08,313 - INFO - Interpolation: 23 missing values → 0 remaining
+2025-10-31 20:18:08,315 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:08,441 - INFO - Loaded HR data: 25470 samples
+2025-10-31 20:18:08,446 - INFO - Interpolation: 3106 missing values → 0 remaining
+2025-10-31 20:18:08,448 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:08,466 - INFO - Loaded Sleep Stage data: 1332 samples
+2025-10-31 20:18:08,468 - INFO - ✓ Successfully loaded subject 34
+2025-10-31 20:18:08,472 - INFO - 
+============================================================
+2025-10-31 20:18:08,473 - INFO - Loading Subject 35
+2025-10-31 20:18:08,475 - INFO - ============================================================
+2025-10-31 20:18:08,480 - INFO - Loaded annotation from 35_annotation.json
+2025-10-31 20:18:08,644 - INFO - Loaded SpO2 data: 37987 samples
+2025-10-31 20:18:08,649 - INFO - Interpolation: 8494 missing values → 0 remaining
+2025-10-31 20:18:08,652 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:08,813 - INFO - Loaded HR data: 32670 samples
+2025-10-31 20:18:08,824 - INFO - Interpolation: 3320 missing values → 0 remaining
+2025-10-31 20:18:08,826 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:08,842 - INFO - Loaded Sleep Stage data: 1267 samples
+2025-10-31 20:18:08,844 - INFO - ✓ Successfully loaded subject 35
+2025-10-31 20:18:08,854 - INFO - 
+============================================================
+2025-10-31 20:18:08,857 - INFO - Loading Subject 36
+2025-10-31 20:18:08,860 - INFO - ============================================================
+2025-10-31 20:18:08,864 - INFO - Loaded annotation from 36_annotation.json
+2025-10-31 20:18:09,047 - INFO - Loaded SpO2 data: 36233 samples
+2025-10-31 20:18:09,052 - INFO - Interpolation: 723 missing values → 0 remaining
+2025-10-31 20:18:09,055 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:09,219 - INFO - Loaded HR data: 35910 samples
+2025-10-31 20:18:09,224 - INFO - Interpolation: 534 missing values → 0 remaining
+2025-10-31 20:18:09,226 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:09,236 - INFO - Loaded Sleep Stage data: 1272 samples
+2025-10-31 20:18:09,238 - INFO - ✓ Successfully loaded subject 36
+2025-10-31 20:18:09,244 - INFO - 
+============================================================
+2025-10-31 20:18:09,245 - INFO - Loading Subject 37
+2025-10-31 20:18:09,247 - INFO - ============================================================
+2025-10-31 20:18:09,252 - INFO - Loaded annotation from 37_annotation.json
+2025-10-31 20:18:09,412 - INFO - Loaded SpO2 data: 36833 samples
+2025-10-31 20:18:09,420 - INFO - Interpolation: 1002 missing values → 0 remaining
+2025-10-31 20:18:09,422 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:09,630 - INFO - Loaded HR data: 36510 samples
+2025-10-31 20:18:09,638 - INFO - Interpolation: 16315 missing values → 0 remaining
+2025-10-31 20:18:09,640 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:09,656 - INFO - Loaded Sleep Stage data: 1233 samples
+2025-10-31 20:18:09,658 - INFO - ✓ Successfully loaded subject 37
+2025-10-31 20:18:09,662 - INFO - 
+============================================================
+2025-10-31 20:18:09,663 - INFO - Loading Subject 38
+2025-10-31 20:18:09,665 - INFO - ============================================================
+2025-10-31 20:18:09,670 - INFO - Loaded annotation from 38_annotation.json
+2025-10-31 20:18:09,857 - INFO - Loaded SpO2 data: 32700 samples
+2025-10-31 20:18:09,861 - INFO - Interpolation: 62 missing values → 0 remaining
+2025-10-31 20:18:09,864 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:10,049 - INFO - Loaded HR data: 33000 samples
+2025-10-31 20:18:10,059 - INFO - Interpolation: 19880 missing values → 0 remaining
+2025-10-31 20:18:10,062 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:10,078 - INFO - Loaded Sleep Stage data: 1183 samples
+2025-10-31 20:18:10,079 - INFO - ✓ Successfully loaded subject 38
+2025-10-31 20:18:10,085 - INFO - 
+============================================================
+2025-10-31 20:18:10,087 - INFO - Loading Subject 39
+2025-10-31 20:18:10,089 - INFO - ============================================================
+2025-10-31 20:18:10,094 - INFO - Loaded annotation from 39_annotation.json
+2025-10-31 20:18:10,275 - INFO - Loaded SpO2 data: 30549 samples
+2025-10-31 20:18:10,280 - INFO - Interpolation: 113 missing values → 0 remaining
+2025-10-31 20:18:10,282 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:10,450 - INFO - Loaded HR data: 36630 samples
+2025-10-31 20:18:10,458 - INFO - Interpolation: 6237 missing values → 0 remaining
+2025-10-31 20:18:10,459 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:10,476 - INFO - Loaded Sleep Stage data: 1299 samples
+2025-10-31 20:18:10,476 - INFO - ✓ Successfully loaded subject 39
+2025-10-31 20:18:10,480 - INFO - 
+============================================================
+2025-10-31 20:18:10,482 - INFO - Loading Subject 40
+2025-10-31 20:18:10,484 - INFO - ============================================================
+2025-10-31 20:18:10,491 - INFO - Loaded annotation from 40_annotation.json
+2025-10-31 20:18:10,666 - INFO - Loaded SpO2 data: 33752 samples
+2025-10-31 20:18:10,673 - INFO - Interpolation: 2853 missing values → 0 remaining
+2025-10-31 20:18:10,675 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:10,858 - INFO - Loaded HR data: 33750 samples
+2025-10-31 20:18:10,865 - INFO - Interpolation: 8342 missing values → 0 remaining
+2025-10-31 20:18:10,868 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:10,877 - INFO - Loaded Sleep Stage data: 1126 samples
+2025-10-31 20:18:10,878 - INFO - ✓ Successfully loaded subject 40
+2025-10-31 20:18:10,883 - INFO - 
+============================================================
+2025-10-31 20:18:10,885 - INFO - Loading Subject 41
+2025-10-31 20:18:10,886 - INFO - ============================================================
+2025-10-31 20:18:10,891 - INFO - Loaded annotation from 41_annotation.json
+2025-10-31 20:18:11,005 - INFO - Loaded SpO2 data: 27263 samples
+2025-10-31 20:18:11,010 - INFO - Interpolation: 73 missing values → 0 remaining
+2025-10-31 20:18:11,011 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:11,138 - INFO - Loaded HR data: 27420 samples
+2025-10-31 20:18:11,143 - INFO - Interpolation: 5 missing values → 0 remaining
+2025-10-31 20:18:11,145 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:11,156 - INFO - Loaded Sleep Stage data: 915 samples
+2025-10-31 20:18:11,157 - INFO - ✓ Successfully loaded subject 41
+2025-10-31 20:18:11,160 - INFO - 
+============================================================
+2025-10-31 20:18:11,161 - INFO - Loading Subject 42
+2025-10-31 20:18:11,163 - INFO - ============================================================
+2025-10-31 20:18:11,169 - INFO - Loaded annotation from 42_annotation.json
+2025-10-31 20:18:11,297 - INFO - Loaded SpO2 data: 26232 samples
+2025-10-31 20:18:11,303 - INFO - Interpolation: 639 missing values → 0 remaining
+2025-10-31 20:18:11,305 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:11,458 - INFO - Loaded HR data: 31860 samples
+2025-10-31 20:18:11,464 - INFO - Interpolation: 8320 missing values → 0 remaining
+2025-10-31 20:18:11,468 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:11,495 - INFO - Loaded Sleep Stage data: 1618 samples
+2025-10-31 20:18:11,496 - INFO - ✓ Successfully loaded subject 42
+2025-10-31 20:18:11,502 - INFO - 
+============================================================
+2025-10-31 20:18:11,504 - INFO - Loading Subject 43
+2025-10-31 20:18:11,507 - INFO - ============================================================
+2025-10-31 20:18:11,510 - INFO - Loaded annotation from 43_annotation.json
+2025-10-31 20:18:11,680 - INFO - Loaded SpO2 data: 33368 samples
+2025-10-31 20:18:11,688 - INFO - Interpolation: 307 missing values → 0 remaining
+2025-10-31 20:18:11,689 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:11,877 - INFO - Loaded HR data: 33870 samples
+2025-10-31 20:18:11,882 - INFO - Interpolation: 26 missing values → 0 remaining
+2025-10-31 20:18:11,884 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:11,893 - INFO - Loaded Sleep Stage data: 1132 samples
+2025-10-31 20:18:11,895 - INFO - ✓ Successfully loaded subject 43
+2025-10-31 20:18:11,897 - INFO - 
+============================================================
+2025-10-31 20:18:11,901 - INFO - Loading Subject 44
+2025-10-31 20:18:11,902 - INFO - ============================================================
+2025-10-31 20:18:11,906 - INFO - Loaded annotation from 44_annotation.json
+2025-10-31 20:18:12,076 - INFO - Loaded SpO2 data: 35146 samples
+2025-10-31 20:18:12,081 - INFO - Interpolation: 35 missing values → 0 remaining
+2025-10-31 20:18:12,084 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:12,265 - INFO - Loaded HR data: 35100 samples
+2025-10-31 20:18:12,271 - INFO - Interpolation: 558 missing values → 0 remaining
+2025-10-31 20:18:12,273 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:12,287 - INFO - Loaded Sleep Stage data: 1172 samples
+2025-10-31 20:18:12,289 - INFO - ✓ Successfully loaded subject 44
+2025-10-31 20:18:12,294 - INFO - 
+============================================================
+2025-10-31 20:18:12,295 - INFO - Loading Subject 45
+2025-10-31 20:18:12,296 - INFO - ============================================================
+2025-10-31 20:18:12,302 - INFO - Loaded annotation from 45_annotation.json
+2025-10-31 20:18:12,490 - INFO - Loaded SpO2 data: 38186 samples
+2025-10-31 20:18:12,495 - INFO - Interpolation: 37 missing values → 0 remaining
+2025-10-31 20:18:12,497 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:12,679 - INFO - Loaded HR data: 38160 samples
+2025-10-31 20:18:12,685 - INFO - Interpolation: 2613 missing values → 0 remaining
+2025-10-31 20:18:12,686 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:12,703 - INFO - Loaded Sleep Stage data: 1207 samples
+2025-10-31 20:18:12,704 - INFO - ✓ Successfully loaded subject 45
+2025-10-31 20:18:12,709 - INFO - 
+============================================================
+2025-10-31 20:18:12,710 - INFO - Loading Subject 46
+2025-10-31 20:18:12,712 - INFO - ============================================================
+2025-10-31 20:18:12,714 - INFO - Loaded annotation from 46_annotation.json
+2025-10-31 20:18:12,826 - INFO - Loaded SpO2 data: 26294 samples
+2025-10-31 20:18:12,830 - INFO - Interpolation: 460 missing values → 0 remaining
+2025-10-31 20:18:12,832 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:12,973 - INFO - Loaded HR data: 26370 samples
+2025-10-31 20:18:12,980 - INFO - Interpolation: 21532 missing values → 0 remaining
+2025-10-31 20:18:12,982 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:13,004 - INFO - Loaded Sleep Stage data: 1217 samples
+2025-10-31 20:18:13,005 - INFO - ✓ Successfully loaded subject 46
+2025-10-31 20:18:13,010 - INFO - 
+============================================================
+2025-10-31 20:18:13,013 - INFO - Loading Subject 47
+2025-10-31 20:18:13,016 - INFO - ============================================================
+2025-10-31 20:18:13,023 - INFO - Loaded annotation from 47_annotation.json
+2025-10-31 20:18:13,178 - INFO - Loaded SpO2 data: 27185 samples
+2025-10-31 20:18:13,188 - INFO - Interpolation: 17 missing values → 0 remaining
+2025-10-31 20:18:13,190 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:13,370 - INFO - Loaded HR data: 27180 samples
+2025-10-31 20:18:13,375 - INFO - Interpolation: 620 missing values → 0 remaining
+2025-10-31 20:18:13,378 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:13,393 - INFO - Loaded Sleep Stage data: 907 samples
+2025-10-31 20:18:13,395 - INFO - ✓ Successfully loaded subject 47
+2025-10-31 20:18:13,398 - INFO - 
+============================================================
+2025-10-31 20:18:13,401 - INFO - Loading Subject 48
+2025-10-31 20:18:13,402 - INFO - ============================================================
+2025-10-31 20:18:13,406 - INFO - Loaded annotation from 48_annotation.json
+2025-10-31 20:18:13,568 - INFO - Loaded SpO2 data: 23780 samples
+2025-10-31 20:18:13,573 - INFO - Interpolation: 57 missing values → 0 remaining
+2025-10-31 20:18:13,575 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:13,687 - INFO - Loaded HR data: 24120 samples
+2025-10-31 20:18:13,692 - INFO - Interpolation: 230 missing values → 0 remaining
+2025-10-31 20:18:13,695 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:13,705 - INFO - Loaded Sleep Stage data: 997 samples
+2025-10-31 20:18:13,709 - INFO - ✓ Successfully loaded subject 48
+2025-10-31 20:18:13,712 - INFO - 
+============================================================
+2025-10-31 20:18:13,714 - INFO - Loading Subject 49
+2025-10-31 20:18:13,715 - INFO - ============================================================
+2025-10-31 20:18:13,720 - INFO - Loaded annotation from 49_annotation.json
+2025-10-31 20:18:13,838 - INFO - Loaded SpO2 data: 27307 samples
+2025-10-31 20:18:13,842 - INFO - Interpolation: 460 missing values → 0 remaining
+2025-10-31 20:18:13,844 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:13,969 - INFO - Loaded HR data: 27150 samples
+2025-10-31 20:18:13,975 - INFO - Interpolation: 8458 missing values → 0 remaining
+2025-10-31 20:18:13,977 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:13,992 - INFO - Loaded Sleep Stage data: 980 samples
+2025-10-31 20:18:13,994 - INFO - ✓ Successfully loaded subject 49
+2025-10-31 20:18:13,998 - INFO - 
+============================================================
+2025-10-31 20:18:14,000 - INFO - Loading Subject 50
+2025-10-31 20:18:14,002 - INFO - ============================================================
+2025-10-31 20:18:14,009 - INFO - Loaded annotation from 50_annotation.json
+2025-10-31 20:18:14,132 - INFO - Loaded SpO2 data: 27394 samples
+2025-10-31 20:18:14,137 - INFO - Interpolation: 71 missing values → 0 remaining
+2025-10-31 20:18:14,139 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:14,288 - INFO - Loaded HR data: 28080 samples
+2025-10-31 20:18:14,293 - INFO - Interpolation: 68 missing values → 0 remaining
+2025-10-31 20:18:14,296 - INFO - Normalized using minmax: min=0.0000, max=1.0000
+2025-10-31 20:18:14,305 - INFO - Loaded Sleep Stage data: 1069 samples
+2025-10-31 20:18:14,305 - INFO - ✓ Successfully loaded subject 50
+2025-10-31 20:18:14,308 - INFO - 
+✓ Successfully loaded 50 subjects

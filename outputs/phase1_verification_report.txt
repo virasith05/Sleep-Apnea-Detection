@@ -1,0 +1,21 @@
+
+================================================================================
+PHASE 1: DATASET VERIFICATION REPORT
+================================================================================
+
+📊 SUMMARY STATISTICS:
+  Total Subjects: 50
+  Average Completeness: 100.0%
+  Min Completeness: 100.0%
+  Max Completeness: 100.0%
+
+📁 FILE AVAILABILITY:
+  ✓ ANNOTATION       50/50 ( 100.0%)
+  ✓ SPO2             50/50 ( 100.0%)
+  ✓ HEART_RATE       50/50 ( 100.0%)
+  ✓ SLEEP_STAGE      50/50 ( 100.0%)
+  ℹ audio (optional)  44/50 (  88.0%)
+
+✓ All subjects have complete required files!
+
+================================================================================
